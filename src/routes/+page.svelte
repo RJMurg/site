@@ -2,7 +2,7 @@
 	import Hero from '#lib/components/custom/hero.svelte';
 
 	const subtitles = [
-		'Graduated 1st Class Honours Student',
+		'1st Class Honours Graduate',
 		'Computer Science w/ German',
 		'Systems Administrator',
 		'Former Societies President',

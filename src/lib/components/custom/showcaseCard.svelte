@@ -20,11 +20,11 @@
 	} = $props();
 </script>
 
-<Card.Root class="m-5 h-full max-w-[30rem] min-w-[16rem]">
+<Card.Root class="m-5 max-w-[36rem] min-w-[16rem] flex-1">
 	<Card.Header class="align-center flex flex-col items-center">
 		{#if !noimage}
 			{#if image !== '/portfolio/'}
-				<img src={image} alt={title} class="h-20 w-20 rounded-full object-cover" />
+				<img src={image} alt={title} class="h-20 w-20 rounded-md object-cover" />
 			{:else}
 				<img src="white.webp" alt="Placeholder" class="h-20 w-20 object-cover" />
 			{/if}

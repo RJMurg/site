@@ -1,5 +1,6 @@
 <script lang="ts">
 	import ShowcaseCard from '#lib/components/custom/showcaseCard.svelte';
+	import type { categories as categoriesType } from '../../../ambient';
 
 	let {
 		title,
@@ -8,7 +9,7 @@
 		noimage = false
 	}: {
 		title?: string;
-		categories: categories;
+		categories: categoriesType;
 		imageDirectory: string;
 		noimage: boolean;
 	} = $props();
@@ -18,7 +19,7 @@
 	<title>RJM - {title}</title>
 </svelte:head>
 
-<section class="overflow-visible">
+<section class="w-full max-w-[112rem] overflow-visible px-4 lg:px-8">
 	{#if title}
 		<h1 class="mt-20 text-center text-4xl">{title}</h1>
 	{/if}
@@ -29,9 +30,9 @@
 				{category.title}
 			</h2>
 			<!-- flex-wrap rather than grid so an incomplete last row is centred -->
-			<div class="flex flex-wrap justify-center gap-6 transition-all duration-200">
+			<div class="flex w-full flex-wrap justify-center gap-6 transition-all duration-200">
 				{#each category.items as item (item.title)}
-					<div class="w-full lg:w-[calc((100%-1.5rem)/2)] xl:w-[calc((100%-3rem)/3)]">
+					<div class="flex w-full justify-center sm:w-[22rem] xl:w-[calc((100%-3rem)/3)]">
 						<ShowcaseCard
 							title={item.title}
 							image={'/' + imageDirectory + '/' + item.image}
