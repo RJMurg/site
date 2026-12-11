@@ -1,0 +1,117 @@
+{
+	"categories": [
+		{
+			"title": "Current Backlog",
+			"items": [
+				{
+					"title": "CloudJam",
+					"image": "cloudjam.svg",
+					"link": "https://github.com/cloudjam-foundation/cloudjam",
+					"shortDescription": "CloudJam Foundation",
+					"description": [
+						"Complete cloud computing competition platform",
+						"Serverless & infinitely scalable",
+						"Current support for AWS",
+						"GCP, Azure & Kubernetes support pending"
+					]
+				},
+				{
+					"title": "RUN!",
+					"image": "",
+					"link": "",
+					"shortDescription": "A Manhunt-style Game",
+					"description": [
+						"Manhunt webapp",
+						"Runners get set time to gain ground",
+						"Chasers get occasional pings of runner locations",
+						"Powerups, safe zones & more"
+					]
+				},
+				{
+					"title": "Rip",
+					"image": "",
+					"link": "",
+					"shortDescription": "A platform-independent Spotify Jam",
+					"description": [
+						"Host creates a shared playlist",
+						"Guests scan QR code and add links from their music platform",
+						"Rip will find and play added songs"
+					]
+				},
+				{
+					"title": "Really JetLagged",
+					"image": "",
+					"link": "",
+					"shortDescription": "A Companion for playing JetLag: The Game",
+					"description": [
+						"Integrates with smart seeker map",
+						"Support for asking questions & giving answers",
+						"Leaderboards & curses and more"
+					]
+				},
+				{
+					"title": "RedShift",
+					"image": "",
+					"link": "",
+					"shortDescription": "An extensible bridge-simulator",
+					"description": [
+						"Similar to EmptyEpsilon or Star Trek: Bridge Crew",
+						"Support for custom ships, modules and more",
+						"Designed for both online & in-person games"
+					]
+				},
+				{
+					"title": "RiskARoute",
+					"image": "",
+					"link": "",
+					"shortDescription": "A Hitman-esque game",
+					"description": [
+						"Runners print & wear QR codes on their front and back",
+						"Killers must find and scan the QR code on the person to eliminate the person",
+						"Game area constantly shrinks",
+						"Will you RiskARoute?"
+					]
+				},
+				{
+					"title": "Replay",
+					"image": "",
+					"link": "",
+					"shortDescription": "The MurgaGames Platform",
+					"description": [
+						"Central WebApp to set up and play all games I create",
+						"Support for RiskARoute, Really-JetLagged, RedShift, RUN! and more"
+					]
+				},
+				{
+					"title": "Khestor",
+					"image": "",
+					"link": "",
+					"shortDescription": "TTRPG Campaign Manager",
+					"description": [
+						"Designed to make worlds feel alive",
+						"Includes Google Maps style route planning",
+						"Notes, Encounters, World events, & more."
+					]
+				},
+				{
+					"title": "Repay",
+					"image": "",
+					"link": "",
+					"shortDescription": "A tracker for how many drinks I owe people",
+					"description": ["Sometimes I say I owe someone a pint", "This tracks that"]
+				},
+				{
+					"title": "Riter",
+					"image": "",
+					"link": "",
+					"shortDescription": "A Typst Document Writer",
+					"description": [
+						"Webapp ala Typst Universe",
+						"Similar features to Word",
+						"Modern collaborative features"
+					]
+				}
+			]
+		}
+	]
+}

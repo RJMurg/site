@@ -21,6 +21,11 @@
 			"external": false
 		},
 		{
+			"path": "/current",
+			"name": "Current Projects",
+			"external": false
+		},
+		{
 			"path": "/buildersplate",
 			"name": "Builder's Plate",
 			"external": false
