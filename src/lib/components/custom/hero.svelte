@@ -14,7 +14,7 @@
 
 <section
 	id="hero"
-	class="flex h-screen w-screen flex-col items-center justify-center overflow-hidden"
+	class="flex h-screen w-full flex-col items-center justify-center overflow-hidden"
 >
 	<div class="flex flex-col items-center justify-center md:flex-row lg:pb-10">
 		<enhanced:img
@@ -55,7 +55,7 @@
 
 	<h2 class="pt-10 text-center text-3xl md:mb-4 md:text-4xl">Find out more about</h2>
 	<div
-		class="items-between flex w-screen flex-col justify-center p-2 text-center text-4xl text-gray-400 md:flex-row md:items-center"
+		class="items-between flex w-full flex-col justify-center p-2 text-center text-4xl text-gray-400 md:flex-row md:items-center"
 	>
 		{#each Routes.routes as route (route.name)}
 			{#if route.name !== 'Home'}

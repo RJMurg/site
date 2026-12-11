@@ -3,7 +3,7 @@
 </script>
 
 <div
-	class="dark flex min-h-screen min-w-screen flex-col items-center justify-center overflow-hidden bg-black text-white"
+	class="dark flex min-h-screen w-full flex-col items-center justify-center overflow-hidden bg-black text-white"
 >
 	<slot />
 </div>

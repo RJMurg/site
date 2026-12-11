@@ -10,7 +10,7 @@
 	};
 </script>
 
-<nav class="navbar fixed top-0 left-0 z-50 w-screen bg-black/80 p-4 shadow-lg ring-1 ring-black/5">
+<nav class="navbar fixed top-0 right-0 left-0 z-50 bg-black/80 p-4 shadow-lg ring-1 ring-black/5">
 	<div class="grid w-full grid-cols-3 text-xl text-gray-400 sm:hidden">
 		<button
 			class="hover:text-grey-400 block h-8 w-8 basis-1/3 cursor-pointer text-white sm:hidden"

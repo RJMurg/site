@@ -110,6 +110,18 @@
 						"Similar features to Word",
 						"Modern collaborative features"
 					]
+				},
+				{
+					"title": "Resent",
+					"image": "",
+					"link": "",
+					"shortDescription": "A Modern Presentation System",
+					"description": [
+						"Similar to PowerPoint... just better",
+						"3D support, morph transitions & more",
+						"Better audio support",
+						"Web Framework build on SvelteKit"
+					]
 				}
 			]
 		}
